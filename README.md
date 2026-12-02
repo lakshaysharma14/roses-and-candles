@@ -6,6 +6,21 @@ A fast, free-to-host website for **Roses and Candles** (trousseau packing, weddi
 - **Text, phone numbers, services** live in one file: [`site.json`](site.json).
 - **Nothing to install** beyond Python 3.8+ (already on most computers). No database, no logins, no monthly bill.
 
+## Live preview and browser-only updates
+
+**View the website:** <https://roses-and-candles.pages.dev>
+
+The site is hosted on Cloudflare Pages. You can review it while the business details and photos are still placeholders. Calls and WhatsApp enquiries will not reach the business until real numbers are added. A custom domain can be connected later.
+
+**No local setup is needed to edit it:**
+
+1. Sign in to your own GitHub account. The repository owner must first invite you through **Settings > Collaborators > Add people**; accept the invitation to get editing access.
+2. **Update text/contact details:** [open the online editor for site.json](https://github.com/lakshaysharma14/roses-and-candles/edit/main/site.json), change the text inside the quotes, keep the quotes/commas/brackets intact, and choose **Commit changes** to `main`.
+3. **Update photos:** [open the images folders on GitHub](https://github.com/lakshaysharma14/roses-and-candles/tree/main/images), choose the matching folder from section 2 below, then **Add file > Upload files > Commit changes** to `main`. Photos are discovered automatically; do not list them in `site.json`. Compress them before uploading.
+4. Cloudflare automatically rebuilds after each commit. Allow a few minutes, then refresh the live website. There is no separate Publish button. If a build fails (for example, because a comma was removed), the last successful website stays live; check the project's **Deployments** tab in Cloudflare for the error.
+
+The site and repository are public. Do not put passwords, private customer information or secret API tokens in them. When a custom domain is connected, update `siteUrl` in `site.json`; keep `basePath` empty for Cloudflare Pages.
+
 ---
 
 ## 1. See the site on your computer
@@ -91,7 +106,7 @@ No GitHub? You can also run `python3 build.py` and drag the `dist/` folder onto 
 
 ### Alternative: GitHub Pages
 
-A ready workflow is included at [`.github/workflows/pages.yml`](.github/workflows/pages.yml). Enable *Settings > Pages > Source: GitHub Actions*. If you do not use a custom domain, set `"basePath": "/<repo-name>"` in `site.json`.
+A manual-only alternative workflow is included at [`.github/workflows/pages.yml`](.github/workflows/pages.yml). It is not used for the live Cloudflare site. If switching to GitHub Pages, enable *Settings > Pages > Source: GitHub Actions*, then use **Actions > GitHub Pages (manual alternative) > Run workflow** to publish updates. If you do not use a custom domain, set `"basePath": "/<repo-name>"` in `site.json`.
 
 ### Contact form
 

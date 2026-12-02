@@ -1,12 +1,11 @@
 # OPTIONAL - only needed if you host on GitHub Pages instead of Cloudflare Pages.
+# Manual only: Cloudflare Pages already deploys every update to main.
 # In the repo: Settings > Pages > Source: "GitHub Actions".
 # If the site lives at https://<user>.github.io/<repo>/ (no custom domain), set
 # "basePath" in site.json to "/<repo>". With a custom domain leave it empty.
-name: Deploy site
+name: GitHub Pages (manual alternative)
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
