@@ -1,0 +1,118 @@
+{
+  "_help": "Edit this file to change text, contact details, services and colours. Photos are NOT listed here - just drop them into the folders under images/ (see README.md).",
+
+  "brand": {
+    "name": "Roses and Candles",
+    "tagline": "Gifts wrapped in romance",
+    "taglineHi": "हर तोहफ़े में प्यार की खुशबू",
+    "shortDescription": "Trousseau packing, wedding gift packing, saree packaging and designer gift hampers - handcrafted with care for your most special moments."
+  },
+
+  "siteUrl": "",
+  "basePath": "",
+
+  "theme": {
+    "primary": "#b3486e",
+    "accent": "#c59a46"
+  },
+
+  "contact": {
+    "people": [
+      { "name": "Owner Name", "phone": "+91 00000 00000" }
+    ],
+    "whatsapp": "+91 00000 00000",
+    "email": "",
+    "hours": "Mon - Sat: 10:00 am - 8:00 pm",
+    "address": {
+      "line1": "House / Shop No., Street",
+      "area": "Your Area",
+      "city": "Your City",
+      "state": "Your State",
+      "pincode": "000000"
+    }
+  },
+
+  "social": {
+    "instagram": "",
+    "facebook": "",
+    "youtube": ""
+  },
+
+  "form": {
+    "web3formsAccessKey": ""
+  },
+
+  "googleReviewsUrl": "",
+
+  "hero": {
+    "eyebrow": "Trousseau · Wedding Gifts · Hampers",
+    "headline": "Packaging that makes every gift unforgettable",
+    "subheading": "From blushing roses to glowing candles - we design elegant, one-of-a-kind packing for weddings and celebrations."
+  },
+
+  "about": {
+    "heading": "Crafting beautiful moments, one gift at a time",
+    "paragraphs": [
+      "Roses and Candles creates elegant, customised packing for weddings and special occasions. From hand-finished trousseau trays to premium gift hampers, every piece is designed with creativity and attention to detail.",
+      "We believe every celebration deserves a personal touch. Our designs blend tradition with modern style, so the gifts you give look as thoughtful as they feel."
+    ]
+  },
+
+  "highlights": [
+    { "title": "Made around your theme", "text": "Colours, fabrics and finishing chosen to match your occasion." },
+    { "title": "Thoughtful finishing", "text": "Neat, premium detailing on every tray, box and hamper." },
+    { "title": "Planned around your date", "text": "Share your event date and we will plan the work to be ready in time." }
+  ],
+
+  "process": [
+    { "title": "Tell us your idea", "text": "Message us on WhatsApp with your occasion, quantity and date." },
+    { "title": "Pick a design", "text": "We suggest designs and share a clear quote." },
+    { "title": "We craft it", "text": "Your order is handcrafted and finished with care." },
+    { "title": "Ready to gift", "text": "Collect or arrange delivery, ready for the big day." }
+  ],
+
+  "services": [
+    {
+      "slug": "trousseau-packing",
+      "title": "Trousseau Packing",
+      "tagline": "Elegant & customised",
+      "summary": "Beautiful, creative trousseau packing that makes your wedding gifts look premium and memorable.",
+      "details": [
+        "Your trousseau is a big part of the wedding story. We pack sarees, jewellery, clothing and keepsakes in trays, boxes and baskets that match your colours and theme.",
+        "Browse a few of our designs below, then message us with your ideas - we will happily customise."
+      ]
+    },
+    {
+      "slug": "wedding-gift-packing",
+      "title": "Wedding Gift Packing",
+      "tagline": "Stylish presentation",
+      "summary": "Attractive, designer packing that adds charm to every present you give at a wedding.",
+      "details": [
+        "Make every shagun, return gift and family present stand out with presentation that feels special.",
+        "We work with ribbons, laces, florals and decorative boxes to create a look you will be proud to hand over."
+      ]
+    },
+    {
+      "slug": "saree-packaging",
+      "title": "Saree Packaging",
+      "tagline": "Graceful & secure",
+      "summary": "Elegant saree packaging in modern and traditional styles, perfect for gifting and special occasions.",
+      "details": [
+        "A beautiful saree deserves beautiful packing. We fold, wrap and present sarees so they arrive looking fresh and gift-ready.",
+        "Choose from classic, floral and designer styles or ask us for something custom."
+      ]
+    },
+    {
+      "slug": "gift-hampers",
+      "title": "Gift Hampers",
+      "tagline": "Curated with love",
+      "summary": "Customised hampers - think roses, candles, sweets and keepsakes - arranged beautifully for every occasion.",
+      "details": [
+        "From festive hampers to wedding and corporate gifting, we arrange everything into a cohesive, good-looking gift.",
+        "Tell us your budget and the person you are gifting, and we will suggest a combination that fits."
+      ]
+    }
+  ],
+
+  "testimonials": []
+}
